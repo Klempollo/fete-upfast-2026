@@ -155,6 +155,10 @@ ol.prog-list li small{display:block;color:var(--muted);font-size:13px;margin-top
 .cover h1{font-size:clamp(38px,5.6vw,80px)}
 .cover h1 .l2{font-size:.62em;margin-top:10px;letter-spacing:-.025em}
 @media (max-width:780px){.faces{gap:14px 8px}.faces figcaption{font-size:11px}}
+.ideas{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.ideas .n{font:500 12px var(--mono);color:var(--lime);letter-spacing:.1em;margin-bottom:10px}
+.ideas h3{font-size:20px;margin-bottom:10px}
+.ideas p{font-size:14.5px}
 @media (max-width:780px){
   .top .hide-m{display:none}
   .profile,.reso{grid-template-columns:1fr}
@@ -210,13 +214,14 @@ ol.prog-list li small{display:block;color:var(--muted);font-size:13px;margin-top
 <section class="slide" data-title="Au programme">
   <div class="inner">
     <p class="kicker rise">Au programme</p>
-    <h2 class="rise">Cinq points. Pas de slide « Next steps ».</h2>
+    <h2 class="rise">Six points. Pas de slide « Next steps ».</h2>
     <ol class="agenda rise">
       <li><b>01</b>Ceux qui partent<i>Adrien, Clément, Valentin</i></li>
       <li><b>02</b>Les anniversaires à venir<i>Benjamin, Pierre, Adrien</i></li>
       <li><b>03</b>Les nouveaux<i>Samir, Melissa</i></li>
       <li><b>04</b>Ceux qui restent<i>Maxime, Massi, Isabelle</i></li>
       <li><b>05</b>La soirée<i>10 décembre, 18h</i></li>
+      <li><b>06</b>Les idées pour la soirée<i>préparez vos vannes</i></li>
     </ol>
   </div>
 </section>
@@ -226,7 +231,7 @@ ol.prog-list li small{display:block;color:var(--muted);font-size:13px;margin-top
   <div class="inner">
     <div class="num rise">01</div>
     <p class="kicker rise">Ceux qui partent</p>
-    <h2 class="rise">Trois départs. Le cabinet va devenir très calme.</h2>
+    <h2 class="rise">Trois départs. Gardez l'énergie que vous avez toujours eue.</h2>
   </div>
 </section>
 
@@ -408,7 +413,24 @@ ol.prog-list li small{display:block;color:var(--muted);font-size:13px;margin-top
   </div>
 </section>
 
+<!-- IDEES -->
+<section class="slide" data-title="Idées pour la soirée">
+  <div class="inner">
+    <p class="kicker rise">06 · Idées pour la soirée</p>
+    <h2 class="rise">Six idées pour que la soirée <em class="s">reste dans les annales</em>.</h2>
+    <div class="cards ideas rise">
+      <div class="card"><div class="n">01</div><h3>La minute de vanne</h3><p>Chacun prépare une vanne sur la personne de son choix. Dans le respect du RGPD : on vanne, on ne divulgue pas.</p><span class="pill l">À préparer avant</span></div>
+      <div class="card"><div class="n">02</div><h3>Le pitch de départ</h3><p>Adrien, Clément et Valentin ont 60 secondes pour pitcher leur départ comme un deal. La salle vote : signé ou pas signé.</p><span class="pill">60 secondes chrono</span></div>
+      <div class="card"><div class="n">03</div><h3>Les Upfast Awards</h3><p>Trophées votés à main levée : meilleure excuse de l'année, roi du « je te rappelle », record de relances reçues…</p><span class="pill">Vote à main levée</span></div>
+      <div class="card"><div class="n">04</div><h3>Le blind test des sonneries</h3><p>On fait sonner des téléphones. Clément doit dire si c'est le sien. Personne n'a jamais su la réponse.</p><span class="pill">Spécial Clément</span></div>
+      <div class="card"><div class="n">05</div><h3>Les pronostics</h3><p>Chacun écrit où il voit les sortants dans un an. Enveloppe scellée, ouverte à la soirée de l'an prochain.</p><span class="pill">Rendez-vous en 2027</span></div>
+      <div class="card"><div class="n">06</div><h3>Le livre d'or</h3><p>Un mot pour ceux qui partent. Pour une fois, pas besoin de relance pour le remplir. Isabelle, tu peux souffler.</p><span class="pill l">Zéro relance</span></div>
+    </div>
+  </div>
+</section>
+
 <!-- 12 FIN -->
+
 <section class="slide final" data-title="Fin">
   <div class="inner">
     <p class="kicker rise">Questions ?</p>
@@ -423,7 +445,7 @@ ol.prog-list li small{display:block;color:var(--muted);font-size:13px;margin-top
 </main>
 
 <footer class="bar">
-  <span id="pg">01 / 12</span>
+  <span id="pg">01 / 13</span>
   <span class="hint">← → ou swipe</span>
   <div class="nav"><button id="bp" aria-label="Slide précédente">←</button><button id="bn" aria-label="Slide suivante">→</button></div>
 </footer>
