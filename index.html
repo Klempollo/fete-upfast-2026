@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Upfast · Board Deck Q4 2026 · Invitation 10.12</title>
+<meta name="description" content="Clôture d'exercice, sorties d'actifs et soirée de fin d'année. Jeudi 10 décembre 2026.">
+<meta property="og:title" content="Upfast · Board Deck Q4 2026">
+<meta property="og:description" content="Convocation à l'Assemblée Générale Extraordinaire du 10 décembre 2026. Présence obligatoire, bonne humeur aussi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+:root{
+  --navy:#07122b; --navy2:#0d1f47; --blue:#2f5bff; --sky:#7fa2ff; --ice:#e8eeff;
+  --ink:#f4f6fb; --muted:#9aa6c4; --line:rgba(127,162,255,.18);
+  --lime:#c8ff3d; --red:#ff5a5f;
+  --display:"Manrope",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace; --serif:"Instrument Serif",Georgia,serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--navy);color:var(--ink);font-family:var(--display);-webkit-font-smoothing:antialiased}
+body{overflow:hidden}
+.bg{position:fixed;inset:0;background:
+  radial-gradient(70% 60% at 85% 10%,rgba(47,91,255,.28),transparent 60%),
+  radial-gradient(60% 50% at 0% 100%,rgba(47,91,255,.16),transparent 60%),
+  linear-gradient(var(--navy),var(--navy));z-index:0}
+.bg::after{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(80% 70% at 50% 40%,#000 20%,transparent 85%);opacity:.35}
+
+/* chrome */
+.top{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:max(14px,env(safe-area-inset-top)) clamp(16px,3vw,36px) 10px;font:500 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);pointer-events:none}
+.top .logo{display:flex;align-items:center;gap:10px;color:var(--ink);font:800 15px/1 var(--display);letter-spacing:-.01em;text-transform:none}
+.top .logo b{color:var(--sky);font-family:var(--mono);font-weight:500}
+.conf{border:1px solid rgba(255,90,95,.55);color:var(--red);padding:5px 8px;border-radius:3px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:5;background:linear-gradient(transparent,rgba(7,18,43,.92) 45%);padding-top:28px!important;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px clamp(16px,3vw,36px) max(14px,env(safe-area-inset-bottom));font:500 11px/1 var(--mono);letter-spacing:.12em;color:var(--muted)}
+.prog{position:fixed;left:0;top:0;height:2px;background:var(--lime);z-index:6;transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.nav{display:flex;gap:8px;pointer-events:auto}
+.nav button{all:unset;cursor:pointer;width:42px;height:42px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--ink);background:rgba(13,31,71,.6);backdrop-filter:blur(6px);font:500 16px var(--mono);transition:border-color .2s,background .2s}
+.nav button:hover{border-color:var(--sky);background:rgba(47,91,255,.25)}
+.nav button:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+.hint{opacity:.7}
+
+/* slides */
+.deck{position:relative;z-index:1;height:100%;}
+.slide{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;padding:clamp(70px,10vh,96px) clamp(20px,6vw,96px) clamp(84px,12vh,110px);display:flex;flex-direction:column;justify-content:center;opacity:0;visibility:hidden;transform:translateX(40px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.8,.2,1),visibility 0s .55s}
+.slide.on{opacity:1;visibility:visible;transform:none;transition:opacity .55s ease,transform .55s cubic-bezier(.2,.8,.2,1)}
+.slide.prev{transform:translateX(-40px)}
+.inner{width:100%;max-width:1180px;margin:0 auto}
+.slide.on .rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.slide.on .rise:nth-child(2){animation-delay:.08s}.slide.on .rise:nth-child(3){animation-delay:.16s}.slide.on .rise:nth-child(4){animation-delay:.24s}.slide.on .rise:nth-child(5){animation-delay:.32s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+.kicker{font:500 12px/1.4 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--sky);margin:0 0 18px;display:flex;gap:12px;align-items:center}
+.kicker::before{content:"";width:28px;height:1px;background:var(--sky)}
+h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.035em;line-height:.98;text-wrap:balance}
+h1{font-size:clamp(46px,8.4vw,124px)}
+h2{font-size:clamp(34px,5.2vw,72px);margin-bottom:22px}
+h3{font-size:clamp(22px,2.4vw,30px);letter-spacing:-.02em;line-height:1.1}
+em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--sky)}
+p{color:var(--muted);font-size:clamp(15px,1.25vw,18px);line-height:1.55;margin:0 0 12px;max-width:44rem}
+.lead{color:var(--ink);font-size:clamp(17px,1.6vw,22px);font-weight:500}
+.foot{font:400 11px/1.5 var(--mono);color:var(--muted);opacity:.75;margin-top:22px;max-width:52rem}
+.foot sup,sup{color:var(--lime);font-family:var(--mono)}
+
+/* cover */
+.cover h1 .l2{display:block;color:var(--sky)}
+.stamp{display:inline-block;margin-top:26px;transform:rotate(-3deg);border:2px solid var(--red);color:var(--red);font:700 12px/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;padding:10px 14px;border-radius:4px}
+.meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:34px;font:500 13px/1.4 var(--mono);color:var(--ink)}
+.meta span{color:var(--muted);display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:4px}
+.count{font:700 clamp(15px,1.4vw,18px)/1 var(--mono);color:var(--lime)}
+
+/* agenda */
+.agenda{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.agenda li{display:grid;grid-template-columns:70px 1fr auto;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:clamp(18px,2vw,26px);font-weight:700;letter-spacing:-.02em}
+.agenda li b{font:500 13px var(--mono);color:var(--sky)}
+.agenda li i{font:400 12px var(--mono);color:var(--muted);font-style:normal;text-align:right}
+
+/* KPIs */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:8px}
+.kpi{border:1px solid var(--line);border-radius:10px;padding:22px;background:linear-gradient(160deg,rgba(13,31,71,.85),rgba(7,18,43,.6))}
+.kpi .v{font:800 clamp(38px,4.2vw,58px)/1 var(--display);letter-spacing:-.04em}
+.kpi .v small{font-size:.45em;color:var(--sky);margin-left:2px}
+.kpi .k{font:500 11px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--sky);margin:10px 0 8px}
+.kpi p{font-size:14px;margin:0}
+.kpi.hl{border-color:rgba(200,255,61,.45)} .kpi.hl .v{color:var(--lime)}
+
+/* section divider */
+.divider .num{font:800 clamp(120px,22vw,300px)/.8 var(--display);letter-spacing:-.06em;color:transparent;-webkit-text-stroke:1.5px rgba(127,162,255,.45);margin-bottom:10px}
+
+/* profile slide */
+.profile{display:grid;grid-template-columns:minmax(220px,360px) 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.ph{position:relative;aspect-ratio:1;width:100%;max-width:360px}
+.ph img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block;box-shadow:0 30px 80px -20px rgba(47,91,255,.55)}
+.ph::before{content:"";position:absolute;inset:-12px;border-radius:50%;border:1px dashed rgba(127,162,255,.4)}
+.tag{position:absolute;bottom:4%;right:-4%;background:var(--lime);color:var(--navy);font:700 12px/1 var(--mono);letter-spacing:.06em;padding:9px 12px;border-radius:999px;transform:rotate(-6deg);white-space:nowrap}
+.role{font:500 12px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:14px 0 22px}
+.role b{color:var(--ink);font-weight:500}
+table.kt{width:100%;border-collapse:collapse;margin:6px 0 4px;font-size:15px}
+.kt td{padding:12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.kt td:first-child{font:500 11px/1.5 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--sky);width:42%;padding-right:16px}
+.kt td:last-child{color:var(--ink)}
+.verdict{margin-top:22px;padding:16px 18px;border-left:3px solid var(--lime);background:rgba(200,255,61,.06);color:var(--ink);font-size:clamp(15px,1.3vw,18px);line-height:1.5;border-radius:0 8px 8px 0}
+.verdict b{font:700 11px/1 var(--mono);letter-spacing:.14em;color:var(--lime);display:block;margin-bottom:8px}
+
+/* chart */
+.chart{display:flex;gap:26px;align-items:flex-end;height:150px;margin:8px 0 10px;padding-bottom:0;border-bottom:1px solid var(--line)}
+.chart .col{flex:0 0 74px;display:flex;flex-direction:column;align-items:center;gap:8px;height:100%;justify-content:flex-end}
+.chart .b{width:100%;background:var(--blue);border-radius:6px 6px 0 0;height:0;transition:height 1s cubic-bezier(.2,.8,.2,1) .3s}
+.chart .b.r{background:var(--red)}
+.slide.on .chart .b{height:var(--h)}
+.chart .col span{font:500 10px/1.2 var(--mono);color:var(--muted);text-align:center;letter-spacing:.06em;text-transform:uppercase}
+.chartwrap{display:flex;gap:28px;align-items:flex-end;flex-wrap:wrap}
+.corr{font:800 44px/1 var(--display);color:var(--lime);letter-spacing:-.03em}
+.corr small{display:block;font:500 10px/1.4 var(--mono);letter-spacing:.14em;color:var(--muted);text-transform:uppercase;margin-top:6px}
+
+/* cards grid */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:6px}
+.card{border:1px solid var(--line);border-radius:14px;padding:22px;background:linear-gradient(160deg,rgba(13,31,71,.9),rgba(7,18,43,.6));display:flex;flex-direction:column}
+.card .hd{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+.card img,.card .ini{width:76px;height:76px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 10px 30px -10px rgba(47,91,255,.7)}
+.card .ini{display:grid;place-items:center;background:repeating-linear-gradient(45deg,#13285a 0 8px,#0d1f47 8px 16px);border:1px dashed rgba(127,162,255,.5);font:800 28px var(--display);color:var(--sky)}
+.card h3{font-size:22px}
+.card .aka{font:500 11px/1.4 var(--mono);color:var(--sky);letter-spacing:.08em;margin-top:4px}
+.card .r{font:500 10px/1.4 var(--mono);color:var(--muted);letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
+.card p{font-size:15px;color:var(--ink);opacity:.88;margin:0 0 10px}
+.card .pill{margin-top:auto;align-self:flex-start;font:700 10px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:7px 10px;border-radius:999px;background:rgba(127,162,255,.14);color:var(--sky)}
+.card .pill.l{background:rgba(200,255,61,.14);color:var(--lime)}
+
+/* resolution */
+.reso{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:start}
+.ticket{border:1px solid rgba(200,255,61,.4);border-radius:16px;padding:26px;background:linear-gradient(160deg,rgba(47,91,255,.22),rgba(7,18,43,.7));position:relative;overflow:hidden}
+.ticket::after{content:"ADOPTÉ";position:absolute;right:-8px;top:18px;transform:rotate(12deg);border:2px solid var(--lime);color:var(--lime);font:800 14px/1 var(--mono);letter-spacing:.2em;padding:8px 12px;border-radius:4px;opacity:.85}
+.ticket dl{margin:0;display:grid;gap:16px}
+.ticket dt{font:500 10px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--sky);margin-bottom:6px}
+.ticket dd{margin:0;font-weight:700;font-size:clamp(18px,1.7vw,22px);letter-spacing:-.01em}
+.ticket dd small{display:block;font-weight:400;font-size:13px;color:var(--muted);margin-top:4px;letter-spacing:0}
+.btn{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:10px;margin-top:22px;background:var(--lime);color:var(--navy);font:800 15px/1 var(--display);padding:15px 20px;border-radius:999px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)} .btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+ol.prog-list{margin:0;padding:0;list-style:none;counter-reset:p;display:grid;gap:12px}
+ol.prog-list li{counter-increment:p;display:grid;grid-template-columns:44px 1fr;gap:10px;align-items:baseline;color:var(--ink);font-size:16px}
+ol.prog-list li::before{content:"R." counter(p,decimal-leading-zero);font:500 11px var(--mono);color:var(--sky);letter-spacing:.06em}
+ol.prog-list li small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+
+.final h1{font-size:clamp(44px,8vw,120px)}
+.sign{display:flex;flex-wrap:wrap;gap:6px;margin-top:30px}
+.sign img{width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid var(--navy);margin-left:-14px;box-shadow:0 6px 18px -6px rgba(0,0,0,.6)}
+.sign img:first-child{margin-left:0}
+
+@media (max-width:780px){
+  .top .hide-m{display:none}
+  .profile,.reso{grid-template-columns:1fr}
+  .ph{max-width:220px;margin:0 auto 6px}
+  .tag{right:-10%}
+  .agenda li{grid-template-columns:44px 1fr;}
+  .agenda li i{display:none}
+  .slide{justify-content:flex-start}
+  .hint{display:none}
+  .chart .col{flex-basis:60px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+<div class="prog" id="prog"></div>
+
+<header class="top">
+  <div class="logo">upfast<b>/</b> <span class="hide-m" style="font:500 11px var(--mono);letter-spacing:.14em;color:var(--muted);text-transform:uppercase">Board Deck · Q4 2026</span></div>
+  <div class="conf">Strictement confidentiel</div>
+</header>
+
+<main class="deck" id="deck">
+
+<!-- 1 COVER -->
+<section class="slide cover" data-title="Couverture">
+  <div class="inner">
+    <p class="kicker rise">Convocation · Assemblée Générale Extraordinaire</p>
+    <h1 class="rise">Clôture d'exercice<span class="l2">&amp; nouveaux horizons.</span></h1>
+    <p class="lead rise" style="margin-top:26px">Fête de fin d'année du cabinet, pot de départ de trois talents qui ont « fait leur temps », et quelques bougies. Une soirée hors du commun pour signer un nouveau chapitre.</p>
+    <div class="meta rise">
+      <div><span>Date</span>Jeudi 10 décembre 2026</div>
+      <div><span>Lieu</span>Dans nos très chers bureaux</div>
+      <div><span>Heure</span>À partir de 18h (arrêtons de faire semblant)</div>
+      <div><span>Compte à rebours</span><b class="count" id="count">J-10</b></div>
+    </div>
+    <div class="stamp rise">Ne pas transférer · Sauf aux gens qui viennent</div>
+  </div>
+</section>
+
+<!-- 2 AGENDA -->
+<section class="slide" data-title="Ordre du jour">
+  <div class="inner">
+    <p class="kicker rise">Ordre du jour</p>
+    <h2 class="rise">Six résolutions, <em class="s">zéro</em> slide inutile<sup>1</sup>.</h2>
+    <ol class="agenda rise">
+      <li><b>01</b>Executive summary<i>chiffres réels, interprétation libre</i></li>
+      <li><b>02</b>Sorties d'actifs<i>3 départs</i></li>
+      <li><b>03</b>Assemblée des bougies<i>3 anniversaires</i></li>
+      <li><b>04</b>Acquisitions stratégiques<i>2 recrues</i></li>
+      <li><b>05</b>Le comité permanent<i>ceux qui restent (et qui paient)</i></li>
+      <li><b>06</b>Résolution finale : la soirée<i>vote à main levée, verre en main</i></li>
+    </ol>
+    <p class="foot">1. Affirmation non auditée.</p>
+  </div>
+</section>
+
+<!-- 3 EXEC SUMMARY -->
+<section class="slide" data-title="Executive summary">
+  <div class="inner">
+    <p class="kicker rise">01 · Executive summary</p>
+    <h2 class="rise">Une année <em class="s">solide</em>. Globalement.</h2>
+    <div class="kpis rise">
+      <div class="kpi hl"><div class="v">+30<small>%</small></div><div class="k">Croissance</div><p>Chiffre le plus vu dans les rêves du CEO. Aussi dans ses mails, ses slides et ses toasts.</p></div>
+      <div class="kpi"><div class="v">25 000</div><div class="k">Talents en base</div><p>Et pourtant, faire passer un profil chez certains clients reste un sport de combat (cf. Pierre).</p></div>
+      <div class="kpi"><div class="v">95<small>%</small></div><div class="k">Freelances encore en mission à 9 mois</div><p>Rétention des salariés sur la même période : on en parle slide suivante.</p></div>
+      <div class="kpi"><div class="v">4 000</div><div class="k">Relances CRA</div><p>Envoyées par Isabelle. Toutes adressées à la même personne<sup>2</sup>.</p></div>
+    </div>
+    <p class="foot">2. L'auteur de ce deck. Il plaide coupable.</p>
+  </div>
+</section>
+
+<!-- 4 DIVIDER DEPARTS -->
+<section class="slide divider" data-title="Sorties d'actifs">
+  <div class="inner">
+    <div class="num rise">02</div>
+    <p class="kicker rise">Sorties d'actifs</p>
+    <h2 class="rise">Trois talents quittent le portefeuille.</h2>
+    <p class="lead rise">Plus-values humaines considérables. Moins-values commerciales… à nuancer. Le comité a choisi de retenir le positif. Principalement.</p>
+  </div>
+</section>
+
+<!-- 5 ADRIEN -->
+<section class="slide" data-title="Adrien">
+  <div class="inner profile">
+    <div class="ph rise"><img src="img/adrien.jpg" alt="Adrien"><span class="tag">AKA PapaSangiac'</span></div>
+    <div>
+      <p class="kicker rise">Sortie d'actif n°1</p>
+      <h2 class="rise" style="margin-bottom:0">Adrien</h2>
+      <p class="role rise"><b>Head of Sales</b> · 2 ans et 7 mois de mandat</p>
+      <table class="kt rise">
+        <tr><td>Taux de deal</td><td>Discutable. Le comité a demandé un audit, l'audit a demandé un verre.</td></tr>
+        <tr><td>Personnes formées</td><td>Incontestable. Rien à redire, et croyez-nous, on a cherché.</td></tr>
+        <tr><td>Situations complexes</td><td>Débloquées. Toutes. Même celles qu'on pensait mortes.</td></tr>
+        <tr><td>Statut LinkedIn</td><td>#OpenToWork. Toujours un coup d'avance sur l'annonce officielle.</td></tr>
+      </table>
+      <div class="verdict rise"><b>VERDICT DU BOARD</b>On ne peut rien dire sur ceux qu'il a formés. C'est bien là le problème : on aurait aimé avoir un truc à dire.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 CLEMENT -->
+<section class="slide" data-title="Clément">
+  <div class="inner profile">
+    <div class="ph rise"><img src="img/clement.jpg" alt="Clément"><span class="tag">AKA le K</span></div>
+    <div>
+      <p class="kicker rise">Sortie d'actif n°2</p>
+      <h2 class="rise" style="margin-bottom:0">Clément</h2>
+      <p class="role rise"><b>Talent Tech Recruiter</b> · 4 ans et quelque (le « quelque » n'a jamais été vérifié)</p>
+      <table class="kt rise">
+        <tr><td>Temps de sommeil</td><td>Supérieur au temps de signature. Mais d'une qualité remarquable.</td></tr>
+        <tr><td>Appels manqués</td><td>« J'ai pas entendu la sonnerie. » Version 1 à 412.</td></tr>
+        <tr><td>Base d'excuses</td><td>Plus fournie que notre base de talents. Propriétaire, non exportable.</td></tr>
+        <tr><td>Ancienneté</td><td>Record du cabinet. On ne l'a jamais vu partir, et pour cause : il dormait.</td></tr>
+      </table>
+      <div class="verdict rise"><b>VERDICT DU BOARD</b>Le board lui offrira un réveil. Il ne l'entendra probablement pas sonner.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 VALENTIN -->
+<section class="slide" data-title="Valentin">
+  <div class="inner profile">
+    <div class="ph rise"><img src="img/valentin.jpg" alt="Valentin"><span class="tag">AKA le V</span></div>
+    <div>
+      <p class="kicker rise">Sortie d'actif n°3</p>
+      <h2 class="rise" style="margin-bottom:0">Valentin</h2>
+      <p class="role rise"><b>Ne passe jamais inaperçu</b> · ni dans un open space, ni dans un tableau de bord</p>
+      <div class="chartwrap rise">
+        <div class="chart">
+          <div class="col"><div class="b" style="--h:82%"></div><span>Deals<br>signés</span></div>
+          <div class="col"><div class="b r" style="--h:82%"></div><span>Arrêts<br>maladie</span></div>
+        </div>
+        <div class="corr">r = 1,00<small>Corrélation parfaite · le comité scientifique est perplexe</small></div>
+      </div>
+      <p style="margin-top:16px">Une régularité métronomique, dans les deux colonnes. Les statisticiens parlent d'un cas d'école. Les RH aussi.</p>
+      <div class="verdict rise"><b>VERDICT DU BOARD</b>Autant de deals que d'arrêts : c'est ce qu'on appelle un équilibre. Prends soin de toi là-bas, et surtout de ta santé.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 DIVIDER BOUGIES -->
+<section class="slide divider" data-title="Assemblée des bougies">
+  <div class="inner">
+    <div class="num rise">03</div>
+    <p class="kicker rise">Assemblée des bougies</p>
+    <h2 class="rise">Ils prennent un an. Le cabinet prend le gâteau.</h2>
+  </div>
+</section>
+
+<!-- 9 ANNIVERSAIRES -->
+<section class="slide" data-title="Anniversaires">
+  <div class="inner">
+    <p class="kicker rise">03 · Anniversaires</p>
+    <h2 class="rise">Trois bougies <em class="s">stratégiques</em>.</h2>
+    <div class="cards rise">
+      <div class="card">
+        <div class="hd"><img src="img/benjamin.jpg" alt="Benjamin"><div><h3>Benjamin</h3><div class="aka">AKA le Boss</div></div></div>
+        <div class="r">Founder à ses heures perdues</div>
+        <p>Apparemment co-founder d'Upfast. Les sources concordent, les preuves arrivent. Bientôt jeune papa : la seule levée de l'année sans term sheet.</p>
+        <p style="opacity:.6;font-size:13px">(Rappel amical : j'ai besoin d'être payé.)</p>
+        <span class="pill l">Double célébration</span>
+      </div>
+      <div class="card">
+        <div class="hd"><img src="img/pierre.jpg" alt="Pierre"><div><h3>Pierre</h3><div class="aka">AKA le P</div></div></div>
+        <div class="r">Sales, quand il le peut</div>
+        <p>Il gère, rien à dire. Mais chez certains clients, faire passer un profil est plus dur que d'obtenir un passeport américain quand on est mexicain.</p>
+        <span class="pill">Diplomate en chef</span>
+      </div>
+      <div class="card">
+        <div class="hd"><img src="img/adrien.jpg" alt="Adrien"><div><h3>Adrien</h3><div class="aka">AKA PapaSangiac'</div></div></div>
+        <div class="r">Head of Sales, sortant</div>
+        <p>Et oui, PapaSangiac' part vers de nouveaux horizons. Mais personne ne quitte le cabinet sans souffler ses bougies. Optimisation des célébrations : départ + anniversaire, une seule soirée.</p>
+        <span class="pill">Synergie détectée</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 ACQUISITIONS -->
+<section class="slide" data-title="Acquisitions">
+  <div class="inner">
+    <p class="kicker rise">04 · Acquisitions stratégiques</p>
+    <h2 class="rise">Encore une fois, <em class="s">bienvenue</em>.</h2>
+    <div class="cards rise">
+      <div class="card">
+        <div class="hd"><img src="img/samir.jpg" alt="Samir"><div><h3>Samir</h3><div class="aka">AKA le S</div></div></div>
+        <div class="r">Senior Talent Tech · Sales à ses heures perdues</div>
+        <p>Encore welcome, le S. Tu n'es plus vraiment nouveau, mais le meilleur pour cette deuxième année dans la famille.</p>
+        <p>Mauvaise nouvelle : tes deux punching-balls officiels quittent le cabinet. Il va falloir en recruter d'autres. Tu sais faire, c'est ton métier.</p>
+        <span class="pill">Recrutement : punching-balls (x2)</span>
+      </div>
+      <div class="card">
+        <div class="hd"><img src="img/melissa.jpg" alt="Melissa"><div><h3>Melissa</h3><div class="aka">AKA… en cours d'attribution</div></div></div>
+        <div class="r">Talent Tech Recruiter</div>
+        <p>Ça délivre plus qu'Uber Eats et Deliveroo réunis. Elle cook, et elle cook fort.</p>
+        <p>Les signatures ne perdent rien pour attendre. Le surnom non plus : le comité y travaille.</p>
+        <span class="pill l">Livraison express</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 COMITE PERMANENT -->
+<section class="slide" data-title="Comité permanent">
+  <div class="inner">
+    <p class="kicker rise">05 · Le comité permanent</p>
+    <h2 class="rise">Ceux qui restent. <em class="s">Et qui paient.</em></h2>
+    <div class="cards rise">
+      <div class="card">
+        <div class="hd"><img src="img/maxime.jpg" alt="Maxime"><div><h3>Maxime</h3><div class="aka">AKA le M</div></div></div>
+        <div class="r">CEO &amp; Co-founder</div>
+        <p>Pas grand-chose à dire, sinon : je veux ma RC 😉. Les 30 % de croissance l'accompagnent jusque dans son sommeil.</p>
+        <p style="opacity:.6;font-size:13px">(J'ai toujours besoin d'être payé.)</p>
+        <span class="pill l">Objectif +30 %</span>
+      </div>
+      <div class="card">
+        <div class="hd"><div class="ini" aria-label="Pas de photo">M</div><div><h3>Massi</h3><div class="aka">AKA en télétravail émotionnel</div></div></div>
+        <div class="r">Sales</div>
+        <p>Doucement mais sûrement : les beaux jours arrivent pour toi, le board y croit.</p>
+        <p>Photo non fournie. Le comité salue la cohérence avec ta présence prévue à notre pot de départ. On te mettra une part de gâteau de côté.</p>
+        <span class="pill">Absence remarquée d'avance</span>
+      </div>
+      <div class="card">
+        <div class="hd"><img src="img/isabelle.jpg" alt="Isabelle"><div><h3>Isabelle</h3><div class="aka">AKA j'ai vraiment besoin d'être payé</div></div></div>
+        <div class="r">La meilleure du cabinet, et de loin</div>
+        <p>Comme pour Maxime : j'ai besoin de ma paie. Merci pour tout, et pardon pour les 4 000 relances qu'il a fallu pour que je remplisse mon CRA 🤡.</p>
+        <span class="pill l">MVP 2026</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 RESOLUTION -->
+<section class="slide" data-title="Résolution finale">
+  <div class="inner">
+    <p class="kicker rise">06 · Résolution finale</p>
+    <h2 class="rise">La soirée est adoptée <em class="s">à l'unanimité</em><sup>3</sup>.</h2>
+    <div class="reso rise">
+      <div class="ticket">
+        <dl>
+          <div><dt>Date</dt><dd>Jeudi 10 décembre 2026</dd></div>
+          <div><dt>Heure</dt><dd>À partir de 18h (arrêtons de faire semblant)</dd></div>
+          <div><dt>Lieu</dt><dd>Dans nos très chers bureaux</dd></div>
+          <div><dt>Dress code</dt><dd>Business festif<small>Pyjama toléré pour Clément, par respect pour ses habitudes.</small></dd></div>
+        </dl>
+        <button class="btn" id="ics">＋ Ajouter à mon agenda</button>
+      </div>
+      <div>
+        <ol class="prog-list">
+          <li><span>Fête de fin d'année du cabinet<small>Bilan 2026, version non comptable.</small></span></li>
+          <li><span>Pot de départ d'Adrien, Clément &amp; Valentin<small>Discours courts. Promis. Plus ou moins.</small></span></li>
+          <li><span>Bougies pour Benjamin, Pierre &amp; Adrien<small>Le gâteau ne sera pas soumis au vote.</small></span></li>
+          <li><span>Ouverture d'un nouveau chapitre<small>Pour ceux qui partent comme pour ceux qui restent.</small></span></li>
+        </ol>
+      </div>
+    </div>
+    <p class="foot">3. Les absents ont voté pour. Massi, ça te concerne.</p>
+  </div>
+</section>
+
+<!-- 13 FINAL -->
+<section class="slide final" data-title="Fin">
+  <div class="inner">
+    <p class="kicker rise">Q&amp;A</p>
+    <h1 class="rise">Des questions ?<br><em class="s">Non.</em> On se voit le 10.</h1>
+    <p class="lead rise" style="margin-top:24px">Merci à tous pour ces années. Ceux qui partent, on vous attend au tournant. Ceux qui restent : continuez à payer les salaires.</p>
+    <div class="sign rise">
+      <img src="img/adrien.jpg" alt=""><img src="img/clement.jpg" alt=""><img src="img/valentin.jpg" alt=""><img src="img/benjamin.jpg" alt=""><img src="img/pierre.jpg" alt=""><img src="img/samir.jpg" alt=""><img src="img/melissa.jpg" alt=""><img src="img/maxime.jpg" alt=""><img src="img/isabelle.jpg" alt="">
+    </div>
+    <p class="foot">Document généré pour usage interne Upfast. Toute ressemblance avec des performances réelles est purement assumée.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="bar">
+  <span id="pg">01 / 13</span>
+  <span class="hint">← → ou swipe</span>
+  <div class="nav"><button id="bp" aria-label="Slide précédente">←</button><button id="bn" aria-label="Slide suivante">→</button></div>
+</footer>
+
+<script>
+(function(){
+  const S=[...document.querySelectorAll('.slide')], N=S.length;
+  let i=0;
+  const pad=n=>String(n).padStart(2,'0');
+  function go(n){
+    n=Math.max(0,Math.min(N-1,n));
+    S.forEach((s,k)=>{s.classList.toggle('on',k===n);s.classList.toggle('prev',k<n);});
+    S[n].scrollTop=0; i=n;
+    document.getElementById('pg').textContent=pad(n+1)+' / '+pad(N)+' · '+S[n].dataset.title;
+    document.getElementById('prog').style.width=((n+1)/N*100)+'%';
+    try{history.replaceState(null,'','#'+(n+1))}catch(e){}
+  }
+  document.getElementById('bn').onclick=()=>go(i+1);
+  document.getElementById('bp').onclick=()=>go(i-1);
+  addEventListener('keydown',e=>{
+    if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(i+1)}
+    if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(i-1)}
+    if(e.key==='Home')go(0); if(e.key==='End')go(N-1);
+  });
+  let x0=null,y0=null;
+  addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+  addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.3)go(i+(dx<0?1:-1));x0=null},{passive:true});
+  const h=parseInt(location.hash.slice(1),10); go(h>0?h-1:0);
+
+  // countdown
+  const ev=new Date('2026-12-10T00:00:00+01:00'), d=Math.ceil((ev-new Date())/864e5);
+  document.getElementById('count').textContent=d>0?'J-'+d:(d===0?"C'est ce soir":'Chapitre clos');
+
+  // ics
+  document.getElementById('ics').onclick=()=>{
+    const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Upfast//Board Deck//FR','BEGIN:VEVENT',
+      'UID:fete-upfast-2026@upfast.io','DTSTAMP:20261130T120000Z',
+      'DTSTART;TZID=Europe/Paris:20261210T180000','DTEND;TZID=Europe/Paris:20261211T010000',
+      'SUMMARY:Upfast · Fête de fin d\'année & pots de départ',
+      'LOCATION:Dans nos très chers bureaux',
+      'DESCRIPTION:Fin d\'année du cabinet\\, départs d\'Adrien\\, Clément et Valentin\\, anniversaires.',
+      'END:VEVENT','END:VCALENDAR'].join('\r\n');
+    const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='soiree-upfast-10-dec.ics';a.click();
+  };
+})();
+</script>
+</body>
+</html>
