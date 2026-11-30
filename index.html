@@ -145,6 +145,16 @@ ol.prog-list li small{display:block;color:var(--muted);font-size:13px;margin-top
 .sign img{width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid var(--navy);margin-left:-14px;box-shadow:0 6px 18px -6px rgba(0,0,0,.6)}
 .sign img:first-child{margin-left:0}
 
+
+.faces{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px 14px;margin:34px 0 26px;max-width:760px}
+.faces figure{margin:0;text-align:center}
+.faces img{width:100%;max-width:110px;aspect-ratio:1;object-fit:cover;border-radius:50%;display:block;margin:0 auto;border:2px solid rgba(127,162,255,.35);box-shadow:0 14px 30px -14px rgba(47,91,255,.8)}
+.faces figcaption{margin-top:8px;font:600 13px/1.2 var(--display);color:var(--ink);display:flex;flex-direction:column;align-items:center;gap:4px}
+.faces b{font:700 9px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:4px 7px;border-radius:999px}
+.faces b.out{background:rgba(255,90,95,.16);color:var(--red)} .faces b.new{background:rgba(200,255,61,.16);color:var(--lime)}
+.cover h1{font-size:clamp(38px,5.6vw,80px)}
+.cover h1 .l2{font-size:.62em;margin-top:10px;letter-spacing:-.025em}
+@media (max-width:780px){.faces{gap:14px 8px}.faces figcaption{font-size:11px}}
 @media (max-width:780px){
   .top .hide-m{display:none}
   .profile,.reso{grid-template-columns:1fr}
@@ -170,260 +180,250 @@ ol.prog-list li small{display:block;color:var(--muted);font-size:13px;margin-top
 
 <main class="deck" id="deck">
 
-<!-- 1 COVER -->
-<section class="slide cover" data-title="Couverture">
+<!-- 1 COVER : toutes les têtes -->
+<section class="slide cover" data-title="Invitation">
   <div class="inner">
-    <p class="kicker rise">Convocation · Assemblée Générale Extraordinaire</p>
-    <h1 class="rise">Clôture d'exercice<span class="l2">&amp; nouveaux horizons.</span></h1>
-    <p class="lead rise" style="margin-top:26px">Fête de fin d'année du cabinet, pot de départ de trois talents qui ont « fait leur temps », et quelques bougies. Une soirée hors du commun pour signer un nouveau chapitre.</p>
+    <p class="kicker rise">Invitation · Jeudi 10 décembre 2026 · 18h</p>
+    <h1 class="rise">Dernière réunion de l'année.<span class="l2">Promis, on ne parle pas de pipeline.</span></h1>
+    <div class="faces rise">
+      <figure><img src="img/adrien.jpg" alt=""><figcaption>Adrien<b class="out">part</b></figcaption></figure>
+      <figure><img src="img/clement.jpg" alt=""><figcaption>Clément<b class="out">part</b></figcaption></figure>
+      <figure><img src="img/valentin.jpg" alt=""><figcaption>Valentin<b class="out">part</b></figcaption></figure>
+      <figure><img src="img/benjamin.jpg" alt=""><figcaption>Benjamin</figcaption></figure>
+      <figure><img src="img/maxime.jpg" alt=""><figcaption>Maxime</figcaption></figure>
+      <figure><img src="img/isabelle.jpg" alt=""><figcaption>Isabelle</figcaption></figure>
+      <figure><img src="img/pierre.jpg" alt=""><figcaption>Pierre</figcaption></figure>
+      <figure><img src="img/massi.jpg" alt=""><figcaption>Massi</figcaption></figure>
+      <figure><img src="img/samir.jpg" alt=""><figcaption>Samir<b class="new">new</b></figcaption></figure>
+      <figure><img src="img/melissa.jpg" alt=""><figcaption>Melissa<b class="new">new</b></figcaption></figure>
+    </div>
+    <p class="lead rise">Fête de fin d'année, pot de départ et bougies. Tout le monde est convoqué, même ceux qui partent.</p>
     <div class="meta rise">
-      <div><span>Date</span>Jeudi 10 décembre 2026</div>
-      <div><span>Lieu</span>Dans nos très chers bureaux</div>
-      <div><span>Heure</span>À partir de 18h (arrêtons de faire semblant)</div>
+      <div><span>Quand</span>Jeudi 10 décembre · À partir de 18h (arrêtons de faire semblant)</div>
+      <div><span>Où</span>Dans nos très chers bureaux</div>
       <div><span>Compte à rebours</span><b class="count" id="count">J-10</b></div>
     </div>
-    <div class="stamp rise">Ne pas transférer · Sauf aux gens qui viennent</div>
   </div>
 </section>
 
-<!-- 2 AGENDA -->
-<section class="slide" data-title="Ordre du jour">
+<!-- 2 AU PROGRAMME -->
+<section class="slide" data-title="Au programme">
   <div class="inner">
-    <p class="kicker rise">Ordre du jour</p>
-    <h2 class="rise">Six résolutions, <em class="s">zéro</em> slide inutile<sup>1</sup>.</h2>
+    <p class="kicker rise">Au programme</p>
+    <h2 class="rise">Cinq points. Pas de slide « Next steps ».</h2>
     <ol class="agenda rise">
-      <li><b>01</b>Executive summary<i>chiffres réels, interprétation libre</i></li>
-      <li><b>02</b>Sorties d'actifs<i>3 départs</i></li>
-      <li><b>03</b>Assemblée des bougies<i>3 anniversaires</i></li>
-      <li><b>04</b>Acquisitions stratégiques<i>2 recrues</i></li>
-      <li><b>05</b>Le comité permanent<i>ceux qui restent (et qui paient)</i></li>
-      <li><b>06</b>Résolution finale : la soirée<i>vote à main levée, verre en main</i></li>
+      <li><b>01</b>Ceux qui partent<i>Adrien, Clément, Valentin</i></li>
+      <li><b>02</b>Ceux qui prennent un an<i>Benjamin, Pierre, Adrien</i></li>
+      <li><b>03</b>Les nouveaux<i>Samir, Melissa</i></li>
+      <li><b>04</b>Ceux qui restent<i>Maxime, Massi, Isabelle</i></li>
+      <li><b>05</b>La soirée<i>10 décembre, 18h</i></li>
     </ol>
-    <p class="foot">1. Affirmation non auditée.</p>
   </div>
 </section>
 
-<!-- 3 EXEC SUMMARY -->
-<section class="slide" data-title="Executive summary">
+<!-- 3 DIVIDER DEPARTS -->
+<section class="slide divider" data-title="Ceux qui partent">
   <div class="inner">
-    <p class="kicker rise">01 · Executive summary</p>
-    <h2 class="rise">Une année <em class="s">solide</em>. Globalement.</h2>
-    <div class="kpis rise">
-      <div class="kpi hl"><div class="v">+30<small>%</small></div><div class="k">Croissance</div><p>Chiffre le plus vu dans les rêves du CEO. Aussi dans ses mails, ses slides et ses toasts.</p></div>
-      <div class="kpi"><div class="v">25 000</div><div class="k">Talents en base</div><p>Et pourtant, faire passer un profil chez certains clients reste un sport de combat (cf. Pierre).</p></div>
-      <div class="kpi"><div class="v">95<small>%</small></div><div class="k">Freelances encore en mission à 9 mois</div><p>Rétention des salariés sur la même période : on en parle slide suivante.</p></div>
-      <div class="kpi"><div class="v">4 000</div><div class="k">Relances CRA</div><p>Envoyées par Isabelle. Toutes adressées à la même personne<sup>2</sup>.</p></div>
-    </div>
-    <p class="foot">2. L'auteur de ce deck. Il plaide coupable.</p>
+    <div class="num rise">01</div>
+    <p class="kicker rise">Ceux qui partent</p>
+    <h2 class="rise">Trois départs. Le cabinet va devenir très calme.</h2>
   </div>
 </section>
 
-<!-- 4 DIVIDER DEPARTS -->
-<section class="slide divider" data-title="Sorties d'actifs">
-  <div class="inner">
-    <div class="num rise">02</div>
-    <p class="kicker rise">Sorties d'actifs</p>
-    <h2 class="rise">Trois talents quittent le portefeuille.</h2>
-    <p class="lead rise">Plus-values humaines considérables. Moins-values commerciales… à nuancer. Le comité a choisi de retenir le positif. Principalement.</p>
-  </div>
-</section>
-
-<!-- 5 ADRIEN -->
+<!-- 4 ADRIEN -->
 <section class="slide" data-title="Adrien">
   <div class="inner profile">
     <div class="ph rise"><img src="img/adrien.jpg" alt="Adrien"><span class="tag">AKA PapaSangiac'</span></div>
     <div>
-      <p class="kicker rise">Sortie d'actif n°1</p>
+      <p class="kicker rise">Départ n°1</p>
       <h2 class="rise" style="margin-bottom:0">Adrien</h2>
-      <p class="role rise"><b>Head of Sales</b> · 2 ans et 7 mois de mandat</p>
+      <p class="role rise"><b>Head of Sales</b> · 2 ans et 7 mois</p>
       <table class="kt rise">
-        <tr><td>Taux de deal</td><td>Discutable. Le comité a demandé un audit, l'audit a demandé un verre.</td></tr>
-        <tr><td>Personnes formées</td><td>Incontestable. Rien à redire, et croyez-nous, on a cherché.</td></tr>
-        <tr><td>Situations complexes</td><td>Débloquées. Toutes. Même celles qu'on pensait mortes.</td></tr>
-        <tr><td>Statut LinkedIn</td><td>#OpenToWork. Toujours un coup d'avance sur l'annonce officielle.</td></tr>
+        <tr><td>Deals signés</td><td>Discutable. On n'en dira pas plus.</td></tr>
+        <tr><td>Gens formés</td><td>Excellents. Ça, on ne peut pas le lui enlever.</td></tr>
+        <tr><td>Dossiers impossibles</td><td>Tous débloqués. Même ceux qu'on croyait perdus.</td></tr>
+        <tr><td>Photo LinkedIn</td><td>#OpenToWork. On aurait dû se méfier.</td></tr>
       </table>
-      <div class="verdict rise"><b>VERDICT DU BOARD</b>On ne peut rien dire sur ceux qu'il a formés. C'est bien là le problème : on aurait aimé avoir un truc à dire.</div>
+      <div class="verdict rise"><b>EN RÉSUMÉ</b>Pas le meilleur closer, mais le meilleur formateur. Et c'est lui qui part. Logique.</div>
     </div>
   </div>
 </section>
 
-<!-- 6 CLEMENT -->
+<!-- 5 CLEMENT -->
 <section class="slide" data-title="Clément">
   <div class="inner profile">
     <div class="ph rise"><img src="img/clement.jpg" alt="Clément"><span class="tag">AKA le K</span></div>
     <div>
-      <p class="kicker rise">Sortie d'actif n°2</p>
+      <p class="kicker rise">Départ n°2</p>
       <h2 class="rise" style="margin-bottom:0">Clément</h2>
-      <p class="role rise"><b>Talent Tech Recruiter</b> · 4 ans et quelque (le « quelque » n'a jamais été vérifié)</p>
+      <p class="role rise"><b>Talent Tech Recruiter</b> · 4 ans et quelque</p>
       <table class="kt rise">
-        <tr><td>Temps de sommeil</td><td>Supérieur au temps de signature. Mais d'une qualité remarquable.</td></tr>
-        <tr><td>Appels manqués</td><td>« J'ai pas entendu la sonnerie. » Version 1 à 412.</td></tr>
-        <tr><td>Base d'excuses</td><td>Plus fournie que notre base de talents. Propriétaire, non exportable.</td></tr>
-        <tr><td>Ancienneté</td><td>Record du cabinet. On ne l'a jamais vu partir, et pour cause : il dormait.</td></tr>
+        <tr><td>Temps à dormir</td><td>Plus que le temps à signer.</td></tr>
+        <tr><td>Excuse préférée</td><td>« Désolé, j'ai pas entendu la sonnerie. »</td></tr>
+        <tr><td>Ancienneté</td><td>Le record du cabinet. Normal, il ne se réveillait pas pour partir.</td></tr>
       </table>
-      <div class="verdict rise"><b>VERDICT DU BOARD</b>Le board lui offrira un réveil. Il ne l'entendra probablement pas sonner.</div>
+      <div class="verdict rise"><b>EN RÉSUMÉ</b>Cadeau de départ : un réveil. Il ne l'entendra pas.</div>
     </div>
   </div>
 </section>
 
-<!-- 7 VALENTIN -->
+<!-- 6 VALENTIN -->
 <section class="slide" data-title="Valentin">
   <div class="inner profile">
     <div class="ph rise"><img src="img/valentin.jpg" alt="Valentin"><span class="tag">AKA le V</span></div>
     <div>
-      <p class="kicker rise">Sortie d'actif n°3</p>
+      <p class="kicker rise">Départ n°3</p>
       <h2 class="rise" style="margin-bottom:0">Valentin</h2>
-      <p class="role rise"><b>Ne passe jamais inaperçu</b> · ni dans un open space, ni dans un tableau de bord</p>
+      <p class="role rise"><b>Ne passe jamais inaperçu</b></p>
       <div class="chartwrap rise">
         <div class="chart">
-          <div class="col"><div class="b" style="--h:82%"></div><span>Deals<br>signés</span></div>
+          <div class="col"><div class="b" style="--h:82%"></div><span>Deals</span></div>
           <div class="col"><div class="b r" style="--h:82%"></div><span>Arrêts<br>maladie</span></div>
         </div>
-        <div class="corr">r = 1,00<small>Corrélation parfaite · le comité scientifique est perplexe</small></div>
+        <div class="corr">1 pour 1<small>Le ratio le plus régulier du cabinet</small></div>
       </div>
-      <p style="margin-top:16px">Une régularité métronomique, dans les deux colonnes. Les statisticiens parlent d'un cas d'école. Les RH aussi.</p>
-      <div class="verdict rise"><b>VERDICT DU BOARD</b>Autant de deals que d'arrêts : c'est ce qu'on appelle un équilibre. Prends soin de toi là-bas, et surtout de ta santé.</div>
+      <p style="margin-top:16px;color:var(--ink)">Autant de deals que d'arrêts maladie. Au moins, on ne peut pas lui reprocher d'être irrégulier.</p>
+      <div class="verdict rise"><b>EN RÉSUMÉ</b>Ça va être calme sans toi. Et prends soin de ta santé, vraiment.</div>
     </div>
   </div>
 </section>
 
-<!-- 8 DIVIDER BOUGIES -->
-<section class="slide divider" data-title="Assemblée des bougies">
+<!-- 7 DIVIDER ANNIVERSAIRES -->
+<section class="slide divider" data-title="Ceux qui prennent un an">
   <div class="inner">
-    <div class="num rise">03</div>
-    <p class="kicker rise">Assemblée des bougies</p>
-    <h2 class="rise">Ils prennent un an. Le cabinet prend le gâteau.</h2>
+    <div class="num rise">02</div>
+    <p class="kicker rise">Ceux qui prennent un an</p>
+    <h2 class="rise">Trois anniversaires. Un seul gâteau. On reste rentables.</h2>
   </div>
 </section>
 
-<!-- 9 ANNIVERSAIRES -->
+<!-- 8 ANNIVERSAIRES -->
 <section class="slide" data-title="Anniversaires">
   <div class="inner">
-    <p class="kicker rise">03 · Anniversaires</p>
-    <h2 class="rise">Trois bougies <em class="s">stratégiques</em>.</h2>
+    <p class="kicker rise">02 · Anniversaires</p>
+    <h2 class="rise">Joyeux anniversaire à…</h2>
     <div class="cards rise">
       <div class="card">
         <div class="hd"><img src="img/benjamin.jpg" alt="Benjamin"><div><h3>Benjamin</h3><div class="aka">AKA le Boss</div></div></div>
         <div class="r">Founder à ses heures perdues</div>
-        <p>Apparemment co-founder d'Upfast. Les sources concordent, les preuves arrivent. Bientôt jeune papa : la seule levée de l'année sans term sheet.</p>
-        <p style="opacity:.6;font-size:13px">(Rappel amical : j'ai besoin d'être payé.)</p>
-        <span class="pill l">Double célébration</span>
+        <p>Co-founder d'Upfast, apparemment. Bientôt papa : enfin un projet qu'il ne pourra pas déléguer.</p>
+        <p style="opacity:.6;font-size:13px">(Et j'ai besoin d'être payé.)</p>
+        <span class="pill l">Bientôt papa</span>
       </div>
       <div class="card">
         <div class="hd"><img src="img/pierre.jpg" alt="Pierre"><div><h3>Pierre</h3><div class="aka">AKA le P</div></div></div>
         <div class="r">Sales, quand il le peut</div>
-        <p>Il gère, rien à dire. Mais chez certains clients, faire passer un profil est plus dur que d'obtenir un passeport américain quand on est mexicain.</p>
-        <span class="pill">Diplomate en chef</span>
+        <p>Il gère, rien à dire. Mais placer un profil chez certains clients, c'est plus dur que d'avoir un passeport américain quand on est mexicain.</p>
+        <span class="pill">Mission impossible</span>
       </div>
       <div class="card">
         <div class="hd"><img src="img/adrien.jpg" alt="Adrien"><div><h3>Adrien</h3><div class="aka">AKA PapaSangiac'</div></div></div>
-        <div class="r">Head of Sales, sortant</div>
-        <p>Et oui, PapaSangiac' part vers de nouveaux horizons. Mais personne ne quitte le cabinet sans souffler ses bougies. Optimisation des célébrations : départ + anniversaire, une seule soirée.</p>
-        <span class="pill">Synergie détectée</span>
+        <div class="r">Head of Sales, sur le départ</div>
+        <p>Il part et il prend un an, le même soir. Pot de départ et bougies : deux fêtes pour le prix d'une.</p>
+        <span class="pill">2 en 1</span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 10 ACQUISITIONS -->
-<section class="slide" data-title="Acquisitions">
+<!-- 9 NOUVEAUX -->
+<section class="slide" data-title="Les nouveaux">
   <div class="inner">
-    <p class="kicker rise">04 · Acquisitions stratégiques</p>
+    <p class="kicker rise">03 · Les nouveaux</p>
     <h2 class="rise">Encore une fois, <em class="s">bienvenue</em>.</h2>
     <div class="cards rise">
       <div class="card">
         <div class="hd"><img src="img/samir.jpg" alt="Samir"><div><h3>Samir</h3><div class="aka">AKA le S</div></div></div>
         <div class="r">Senior Talent Tech · Sales à ses heures perdues</div>
-        <p>Encore welcome, le S. Tu n'es plus vraiment nouveau, mais le meilleur pour cette deuxième année dans la famille.</p>
-        <p>Mauvaise nouvelle : tes deux punching-balls officiels quittent le cabinet. Il va falloir en recruter d'autres. Tu sais faire, c'est ton métier.</p>
-        <span class="pill">Recrutement : punching-balls (x2)</span>
+        <p>Plus vraiment nouveau, toujours le bienvenu. Le meilleur pour ta deuxième année dans la famille.</p>
+        <p>Mauvaise nouvelle : tes deux souffre-douleur, Val et Klem, s'en vont. Il va falloir en recruter d'autres.</p>
+        <span class="pill">Poste à pourvoir : souffre-douleur</span>
       </div>
       <div class="card">
-        <div class="hd"><img src="img/melissa.jpg" alt="Melissa"><div><h3>Melissa</h3><div class="aka">AKA… en cours d'attribution</div></div></div>
+        <div class="hd"><img src="img/melissa.jpg" alt="Melissa"><div><h3>Melissa</h3><div class="aka">AKA… surnom en cours de recrutement</div></div></div>
         <div class="r">Talent Tech Recruiter</div>
-        <p>Ça délivre plus qu'Uber Eats et Deliveroo réunis. Elle cook, et elle cook fort.</p>
-        <p>Les signatures ne perdent rien pour attendre. Le surnom non plus : le comité y travaille.</p>
+        <p>Elle livre plus vite qu'Uber Eats et Deliveroo. Elle cook, et elle cook fort.</p>
+        <p>Les signatures arrivent. Elles ne perdent rien pour attendre.</p>
         <span class="pill l">Livraison express</span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 11 COMITE PERMANENT -->
-<section class="slide" data-title="Comité permanent">
+<!-- 10 CEUX QUI RESTENT -->
+<section class="slide" data-title="Ceux qui restent">
   <div class="inner">
-    <p class="kicker rise">05 · Le comité permanent</p>
+    <p class="kicker rise">04 · Ceux qui restent</p>
     <h2 class="rise">Ceux qui restent. <em class="s">Et qui paient.</em></h2>
     <div class="cards rise">
       <div class="card">
         <div class="hd"><img src="img/maxime.jpg" alt="Maxime"><div><h3>Maxime</h3><div class="aka">AKA le M</div></div></div>
         <div class="r">CEO &amp; Co-founder</div>
-        <p>Pas grand-chose à dire, sinon : je veux ma RC 😉. Les 30 % de croissance l'accompagnent jusque dans son sommeil.</p>
-        <p style="opacity:.6;font-size:13px">(J'ai toujours besoin d'être payé.)</p>
-        <span class="pill l">Objectif +30 %</span>
+        <p>+30 % de croissance : le chiffre qu'il voit même en dormant.</p>
+        <p>Moi, je veux juste ma RC 😉. (Et oui, j'ai toujours besoin d'être payé.)</p>
+        <span class="pill l">+30 %</span>
       </div>
       <div class="card">
-        <div class="hd"><div class="ini" aria-label="Pas de photo">M</div><div><h3>Massi</h3><div class="aka">AKA en télétravail émotionnel</div></div></div>
+        <div class="hd"><img src="img/massi.jpg" alt="Massi"><div><h3>Massi</h3><div class="aka">AKA le Ma</div></div></div>
         <div class="r">Sales</div>
-        <p>Doucement mais sûrement : les beaux jours arrivent pour toi, le board y croit.</p>
-        <p>Photo non fournie. Le comité salue la cohérence avec ta présence prévue à notre pot de départ. On te mettra une part de gâteau de côté.</p>
-        <span class="pill">Absence remarquée d'avance</span>
+        <p>Doucement mais sûrement. Les beaux jours arrivent pour toi.</p>
+        <p>Seul absent annoncé à notre pot de départ. On ne le prend pas mal. Enfin, un peu quand même.</p>
+        <span class="pill">On te garde une part</span>
       </div>
       <div class="card">
         <div class="hd"><img src="img/isabelle.jpg" alt="Isabelle"><div><h3>Isabelle</h3><div class="aka">AKA j'ai vraiment besoin d'être payé</div></div></div>
-        <div class="r">La meilleure du cabinet, et de loin</div>
-        <p>Comme pour Maxime : j'ai besoin de ma paie. Merci pour tout, et pardon pour les 4 000 relances qu'il a fallu pour que je remplisse mon CRA 🤡.</p>
+        <div class="r">La meilleure du cabinet, de loin</div>
+        <p>Merci pour tout. Et désolé pour les 4 000 relances qu'il a fallu pour que je remplisse mon CRA 🤡.</p>
         <span class="pill l">MVP 2026</span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 12 RESOLUTION -->
-<section class="slide" data-title="Résolution finale">
+<!-- 11 LA SOIREE -->
+<section class="slide" data-title="La soirée">
   <div class="inner">
-    <p class="kicker rise">06 · Résolution finale</p>
-    <h2 class="rise">La soirée est adoptée <em class="s">à l'unanimité</em><sup>3</sup>.</h2>
+    <p class="kicker rise">05 · La soirée</p>
+    <h2 class="rise">Adopté <em class="s">à l'unanimité</em><sup>*</sup>.</h2>
     <div class="reso rise">
       <div class="ticket">
         <dl>
-          <div><dt>Date</dt><dd>Jeudi 10 décembre 2026</dd></div>
+          <div><dt>Quand</dt><dd>Jeudi 10 décembre 2026</dd></div>
           <div><dt>Heure</dt><dd>À partir de 18h (arrêtons de faire semblant)</dd></div>
-          <div><dt>Lieu</dt><dd>Dans nos très chers bureaux</dd></div>
-          <div><dt>Dress code</dt><dd>Business festif<small>Pyjama toléré pour Clément, par respect pour ses habitudes.</small></dd></div>
+          <div><dt>Où</dt><dd>Dans nos très chers bureaux</dd></div>
+          <div><dt>Dress code</dt><dd>Comme d'habitude<small>Pyjama toléré pour Clément.</small></dd></div>
         </dl>
         <button class="btn" id="ics">＋ Ajouter à mon agenda</button>
       </div>
       <div>
         <ol class="prog-list">
-          <li><span>Fête de fin d'année du cabinet<small>Bilan 2026, version non comptable.</small></span></li>
-          <li><span>Pot de départ d'Adrien, Clément &amp; Valentin<small>Discours courts. Promis. Plus ou moins.</small></span></li>
-          <li><span>Bougies pour Benjamin, Pierre &amp; Adrien<small>Le gâteau ne sera pas soumis au vote.</small></span></li>
-          <li><span>Ouverture d'un nouveau chapitre<small>Pour ceux qui partent comme pour ceux qui restent.</small></span></li>
+          <li><span>Fête de fin d'année<small>Bilan 2026, sans tableau Excel.</small></span></li>
+          <li><span>Pot de départ d'Adrien, Clément &amp; Valentin<small>Discours courts. Promis.</small></span></li>
+          <li><span>Bougies pour Benjamin, Pierre &amp; Adrien<small>Un seul gâteau, on l'a dit.</small></span></li>
+          <li><span>Un nouveau chapitre pour tout le monde<small>Pour ceux qui partent comme pour ceux qui restent.</small></span></li>
         </ol>
       </div>
     </div>
-    <p class="foot">3. Les absents ont voté pour. Massi, ça te concerne.</p>
+    <p class="foot">* Les absents ont voté pour. Massi, on parle de toi.</p>
   </div>
 </section>
 
-<!-- 13 FINAL -->
+<!-- 12 FIN -->
 <section class="slide final" data-title="Fin">
   <div class="inner">
-    <p class="kicker rise">Q&amp;A</p>
-    <h1 class="rise">Des questions ?<br><em class="s">Non.</em> On se voit le 10.</h1>
-    <p class="lead rise" style="margin-top:24px">Merci à tous pour ces années. Ceux qui partent, on vous attend au tournant. Ceux qui restent : continuez à payer les salaires.</p>
+    <p class="kicker rise">Questions ?</p>
+    <h1 class="rise">Non ? Parfait.<br><em class="s">On se voit le 10.</em></h1>
+    <p class="lead rise" style="margin-top:24px">Merci à tous pour ces années. Ceux qui partent : on vous attend au tournant. Ceux qui restent : continuez à payer les salaires.</p>
     <div class="sign rise">
-      <img src="img/adrien.jpg" alt=""><img src="img/clement.jpg" alt=""><img src="img/valentin.jpg" alt=""><img src="img/benjamin.jpg" alt=""><img src="img/pierre.jpg" alt=""><img src="img/samir.jpg" alt=""><img src="img/melissa.jpg" alt=""><img src="img/maxime.jpg" alt=""><img src="img/isabelle.jpg" alt="">
+      <img src="img/adrien.jpg" alt=""><img src="img/clement.jpg" alt=""><img src="img/valentin.jpg" alt=""><img src="img/benjamin.jpg" alt=""><img src="img/maxime.jpg" alt=""><img src="img/isabelle.jpg" alt=""><img src="img/pierre.jpg" alt=""><img src="img/massi.jpg" alt=""><img src="img/samir.jpg" alt=""><img src="img/melissa.jpg" alt="">
     </div>
-    <p class="foot">Document généré pour usage interne Upfast. Toute ressemblance avec des performances réelles est purement assumée.</p>
   </div>
 </section>
 
 </main>
 
 <footer class="bar">
-  <span id="pg">01 / 13</span>
+  <span id="pg">01 / 12</span>
   <span class="hint">← → ou swipe</span>
   <div class="nav"><button id="bp" aria-label="Slide précédente">←</button><button id="bn" aria-label="Slide suivante">→</button></div>
 </footer>
